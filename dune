@@ -1,0 +1,17 @@
+(include_subdirs qualified)
+
+(env
+ (_
+  ; 42 is for older OCaml compatibility, 70 requires an interface file,
+  ; and 187 reports intentional use of OxCaml extensions.
+  (flags
+   (:standard -w +a-42-70-187 -warn-error +a -alert @deprecated))))
+
+(executable
+ (name main)
+ (public_name aoc2026)
+ (libraries core)
+ (flags
+  (:standard -open Core))
+ (preprocess
+  (pps ppx_jane)))

@@ -1,0 +1,12 @@
+opam-version: "2.0"
+maintainer: "AOC2026 project maintainers"
+synopsis: "Advent of Code 2026 starter"
+depends: [
+  "oxcaml"
+  "dune" {>= "3.7"}
+  "core"
+  "ppx_jane"
+]
+build: [
+  ["dune" "build" "-p" name "-j" jobs]
+]

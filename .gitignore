@@ -1,0 +1,31 @@
+# Dune and the local opam switch
+/_build/
+/_opam/
+/aoc2026.install
+
+# OCaml compiler and editor artifacts
+*.annot
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.cmxs
+*.cmt
+*.cmti
+*.o
+*.a
+*.byte
+*.native
+.merlin
+
+# Neovim swap, backup, undo, and history files
+*.swp
+*.swo
+.*.sw?
+*~
+.netrwhist
+.nvimlog
+
+# Advent of Code puzzle inputs (not meant to be shared)
+input.txt

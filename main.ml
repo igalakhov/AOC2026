@@ -1,0 +1,20 @@
+open Days
+
+let () =
+  let solutions : (module Lib.Types.Solution) Int.Map.t =
+    [ 1, (module Day01 : Lib.Types.Solution) ] |> Int.Map.of_alist_exn
+  in
+  match Sys.get_argv () with
+  | [| _; day |] ->
+    (match Map.find solutions (Int.of_string day) with
+     | Some (module S) ->
+       let input = S.parse (In_channel.input_all In_channel.stdin) in
+       printf "Part 1: %s\n" (Sexp.to_string_hum [%sexp (S.part1 input : S.output1)]);
+       printf "Part 2: %s\n" (Sexp.to_string_hum [%sexp (S.part2 input : S.output2)])
+     | None ->
+       eprint_s [%message "Unrecognized day" (day : string)];
+       exit 1)
+  | args ->
+    eprint_s [%message "Unrecognized args" (args : string array)];
+    exit 1
+;;
