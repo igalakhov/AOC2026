@@ -5,6 +5,7 @@ let () =
     [ 1, (module Day01 : Lib.Types.Solution)
     ; 2, (module Day02 : Lib.Types.Solution)
     ; 3, (module Day03 : Lib.Types.Solution)
+    ; 4, (module Day04 : Lib.Types.Solution)
     ]
     |> Int.Map.of_alist_exn
   in
