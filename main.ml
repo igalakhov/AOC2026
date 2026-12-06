@@ -2,7 +2,8 @@ open Days
 
 let () =
   let solutions : (module Lib.Types.Solution) Int.Map.t =
-    [ 1, (module Day01 : Lib.Types.Solution) ] |> Int.Map.of_alist_exn
+    [ 1, (module Day01 : Lib.Types.Solution); 2, (module Day02 : Lib.Types.Solution) ]
+    |> Int.Map.of_alist_exn
   in
   match Sys.get_argv () with
   | [| _; day |] ->
