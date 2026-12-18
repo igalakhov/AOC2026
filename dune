@@ -10,7 +10,7 @@
 (executable
  (name main)
  (public_name aoc2026)
- (libraries core)
+ (libraries core zarith)
  (flags
   (:standard -open Core))
  (preprocess
