@@ -9,6 +9,7 @@ let () =
     ; 5, (module Day05 : Lib.Types.Solution)
     ; 6, (module Day06 : Lib.Types.Solution)
     ; 7, (module Day07 : Lib.Types.Solution)
+    ; 8, (module Day08 : Lib.Types.Solution)
     ; 9, (module Day09 : Lib.Types.Solution)
     ]
     |> Int.Map.of_alist_exn
